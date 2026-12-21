@@ -80,20 +80,11 @@ const FOUNDERS = [
 
 const DEPARTMENT_LEADS = [
   {
-    name: 'Thevin Tennakoon',
-    initials: 'TT',
-    title: 'Director',
-    department: 'Apex World Foreign Employment',
-    image: '/images/team/thevin-tennakoon.jpg',
-    experience: 'Executive Leadership',
-    focus: 'Strategic Operations, International Partnerships & Talent Mobilization',
-  },
-  {
     name: 'Jayampathy Hakmana',
     initials: 'JH',
     title: 'Director',
     department: 'Apex World Foreign Employment',
-    image: '/images/team/jayampathy-hakmana.jpg',
+    image: '/images/team/thevin-tennakoon.jpg',
     experience: 'Executive Leadership',
     focus: 'Global Employer Relations, Workforce Deployment & Quality Assurance',
   },
@@ -102,9 +93,18 @@ const DEPARTMENT_LEADS = [
     initials: 'GA',
     title: 'Licensee',
     department: 'Apex World Foreign Employment',
-    image: '/images/team/gawrawa-anuradhanayake.jpg',
+    image: '/images/team/jayampathy-hakmana.jpg',
     experience: 'SLBFE Licensee',
     focus: 'SLBFE Regulatory Compliance, Licensing & Ethical Recruitment Governance',
+  },
+  {
+    name: 'Thevin Tennakoon',
+    initials: 'TT',
+    title: 'Director',
+    department: 'Apex World Foreign Employment',
+    image: '/images/team/gawrawa-anuradhanayake.jpg',
+    experience: 'Executive Leadership',
+    focus: 'Strategic Operations, International Partnerships & Talent Mobilization',
   },
 ];
 

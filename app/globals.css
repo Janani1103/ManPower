@@ -48,6 +48,23 @@ html.dark .bg-slate-100 {
   background-color: #1e293b !important;
 }
 
+html.dark .bg-sky-50 {
+  background-color: rgba(14, 165, 233, 0.15) !important;
+  border-color: rgba(56, 189, 248, 0.3) !important;
+}
+
+html.dark .bg-emerald-50 {
+  background-color: rgba(16, 185, 129, 0.15) !important;
+  border-color: rgba(52, 211, 153, 0.3) !important;
+}
+
+html.dark .bg-emerald-50 .text-emerald-800,
+html.dark .bg-emerald-50.text-emerald-800,
+html.dark .bg-emerald-50 .text-emerald-700,
+html.dark .bg-emerald-50.text-emerald-700 {
+  color: #6ee7b7 !important;
+}
+
 html.dark .text-slate-950,
 html.dark .text-slate-900,
 html.dark .text-apex-navy {
